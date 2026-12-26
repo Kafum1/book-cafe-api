@@ -46,15 +46,6 @@
       "desc": "日常物品的设计逻辑",
       "stock": 2,
       "image": "https://picsum.photos/seed/book301/400/400"
-    },
-    {
-      "id": 401,
-      "name": "猜猜我有多爱你",
-      "category": "儿童绘本",
-      "emoji": "📚",
-      "desc": "温暖亲子绘本",
-      "stock": 5,
-      "image": "https://picsum.photos/seed/book401/400/400"
     }
   ],
   "coffees": [
@@ -84,24 +75,6 @@
       "desc": "茶香浓郁",
       "price": 24,
       "image": "https://picsum.photos/seed/coffee3/400/400"
-    },
-    {
-      "id": 4,
-      "name": "柠檬气泡水",
-      "category": "特调饮品",
-      "emoji": "🍋",
-      "desc": "清爽解腻",
-      "price": 16,
-      "image": "https://picsum.photos/seed/coffee4/400/400"
-    },
-    {
-      "id": 5,
-      "name": "芝士蛋糕",
-      "category": "甜点轻食",
-      "emoji": "🍰",
-      "desc": "下午茶推荐",
-      "price": 28,
-      "image": "https://picsum.photos/seed/coffee5/400/400"
     }
   ],
   "activities": [
@@ -114,50 +87,30 @@
       "desc": "带一本最近在读的书，与书友交换阅读感受。",
       "joined": 12,
       "total": 20
-    },
-    {
-      "id": 2,
-      "emoji": "☕",
-      "title": "咖啡手冲体验课",
-      "time": "周日 14:00-16:00",
-      "location": "一楼吧台区",
-      "desc": "了解手冲器具、水温与萃取，现场品尝不同豆种。",
-      "joined": 8,
-      "total": 12
-    },
-    {
-      "id": 3,
-      "emoji": "🎨",
-      "title": "绘本亲子共读",
-      "time": "下周六 10:00-11:30",
-      "location": "儿童绘本区",
-      "desc": "适合 3-8 岁儿童与家长共同参与。",
-      "joined": 6,
-      "total": 15
     }
   ],
   "orders": [
     {
-      "id": 1001,
-      "orderNo": "C1001",
+      "id": 1004,
+      "orderNo": "C1004",
       "userId": 1,
       "type": "coffee",
       "title": "咖啡订单",
       "items": [
         {
-          "id": 2,
-          "name": "拿铁",
-          "emoji": "🥛",
-          "spec": "大杯/热",
+          "id": 5,
+          "name": "芝士蛋糕",
+          "emoji": "🍰",
+          "spec": "默认",
           "count": 1,
-          "price": 22
+          "price": 28
         }
       ],
-      "total": 22,
-      "method": "到店自取",
+      "total": 28,
+      "method": "堂食",
       "remark": "",
-      "status": "已完成",
-      "createTime": "2026-12-24 15:00:00"
+      "status": "待取餐",
+      "createTime": "2026-12-21 16:30:00"
     },
     {
       "id": 1002,
@@ -182,72 +135,6 @@
       "createTime": "2026-12-23 10:20:00"
     },
     {
-      "id": 1003,
-      "orderNo": "C1003",
-      "userId": 1,
-      "type": "coffee",
-      "title": "咖啡订单",
-      "items": [
-        {
-          "id": 3,
-          "name": "抹茶拿铁",
-          "emoji": "🍵",
-          "spec": "大杯/热",
-          "count": 1,
-          "price": 24
-        }
-      ],
-      "total": 24,
-      "method": "外带",
-      "remark": "",
-      "status": "已完成",
-      "createTime": "2026-12-22 14:10:00"
-    },
-    {
-      "id": 1004,
-      "orderNo": "C1004",
-      "userId": 1,
-      "type": "coffee",
-      "title": "咖啡订单",
-      "items": [
-        {
-          "id": 5,
-          "name": "芝士蛋糕",
-          "emoji": "🍰",
-          "spec": "默认",
-          "count": 1,
-          "price": 28
-        }
-      ],
-      "total": 28,
-      "method": "堂食",
-      "remark": "",
-      "status": "待取餐",
-      "createTime": "2026-12-21 16:30:00"
-    },
-    {
-      "id": 1005,
-      "orderNo": "C1005",
-      "userId": 1,
-      "type": "coffee",
-      "title": "咖啡订单",
-      "items": [
-        {
-          "id": 2,
-          "name": "拿铁",
-          "emoji": "🥛",
-          "spec": "大杯/冰",
-          "count": 1,
-          "price": 22
-        }
-      ],
-      "total": 22,
-      "method": "外带",
-      "remark": "",
-      "status": "待取餐",
-      "createTime": "2026-12-20 09:15:00"
-    },
-    {
       "id": 2001,
       "orderNo": "B2001",
       "userId": 1,
@@ -266,7 +153,7 @@
       "total": 0,
       "method": "到店自取",
       "remark": "",
-      "status": "已归还",
+      "status": "借阅中",
       "createTime": "2026-12-24 11:00:00"
     },
     {
@@ -277,65 +164,61 @@
       "title": "靠窗位 · 2人",
       "detail": "今天 14:00-16:00",
       "total": 0,
-      "status": "已取消",
+      "status": "已预约",
       "contact": "张三",
       "phone": "13800138000",
       "createTime": "2026-12-24 12:00:00"
-    },
-    {
-      "orderNo": "B1798116524932",
-      "userId": 1,
-      "type": "book",
-      "title": "图书借阅",
-      "items": [
-        {
-          "id": 101,
-          "itemType": "book",
-          "name": "小王子",
-          "emoji": "📘",
-          "price": 0,
-          "spec": "借阅",
-          "count": 1
-        }
-      ],
-      "total": 0,
-      "method": "到店自取",
-      "remark": "",
-      "status": "已归还",
-      "createTime": "2026/12/24 20:48:44",
-      "id": 3002
     }
   ],
   "lockers": [
     {
       "id": "A01",
       "type": "中格口",
-      "status": "空闲"
+      "status": "空闲",
+      "userId": null,
+      "nickname": "",
+      "openTime": ""
     },
     {
       "id": "A02",
       "type": "中格口",
-      "status": "空闲"
+      "status": "使用中",
+      "userId": -1,
+      "nickname": "其他用户",
+      "openTime": ""
     },
     {
       "id": "A03",
       "type": "大格口",
-      "status": "空闲"
+      "status": "空闲",
+      "userId": null,
+      "nickname": "",
+      "openTime": ""
     },
     {
       "id": "B01",
       "type": "小格口",
-      "status": "空闲"
+      "status": "空闲",
+      "userId": null,
+      "nickname": "",
+      "openTime": ""
     },
     {
       "id": "B02",
       "type": "小格口",
-      "status": "空闲"
+      "status": "使用中",
+      "userId": -1,
+      "nickname": "其他用户",
+      "openTime": ""
     },
     {
       "id": "B03",
       "type": "大格口",
-      "status": "空闲"
+      "status": "空闲",
+      "userId": null,
+      "nickname": "",
+      "openTime": ""
     }
-  ]
+  ],
+  "lockerRecords": []
 }
