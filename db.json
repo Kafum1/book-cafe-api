@@ -138,26 +138,48 @@
   ],
   "orders": [
     {
-      "id": 1004,
-      "orderNo": "C1004",
+      "id": 1001,
+      "orderNo": "C1001",
       "userId": 1,
       "type": "coffee",
       "title": "咖啡订单",
       "items": [
         {
-          "id": 5,
-          "name": "芝士蛋糕",
-          "emoji": "🍰",
-          "spec": "默认",
+          "id": 2,
+          "name": "拿铁",
+          "emoji": "🥛",
+          "spec": "大杯/热",
           "count": 1,
-          "price": 28
+          "price": 22
         }
       ],
-      "total": 28,
-      "method": "堂食",
+      "total": 22,
+      "method": "到店自取",
       "remark": "",
       "status": "待取餐",
-      "createTime": "2026-12-21 16:30:00"
+      "createTime": "2026-12-24 15:00:00"
+    },
+    {
+      "id": 1002,
+      "orderNo": "C1002",
+      "userId": 1,
+      "type": "coffee",
+      "title": "咖啡订单",
+      "items": [
+        {
+          "id": 1,
+          "name": "美式咖啡",
+          "emoji": "☕",
+          "spec": "中杯/冰",
+          "count": 1,
+          "price": 18
+        }
+      ],
+      "total": 18,
+      "method": "堂食",
+      "remark": "",
+      "status": "已完成",
+      "createTime": "2026-12-23 10:20:00"
     },
     {
       "id": 2001,
@@ -182,6 +204,28 @@
       "createTime": "2026-12-24 11:00:00"
     },
     {
+      "id": 2002,
+      "orderNo": "B2002",
+      "userId": 1,
+      "type": "book",
+      "title": "图书借阅",
+      "items": [
+        {
+          "id": 102,
+          "name": "活着",
+          "emoji": "📙",
+          "spec": "借阅",
+          "count": 1,
+          "price": 0
+        }
+      ],
+      "total": 0,
+      "method": "到店自取",
+      "remark": "",
+      "status": "已归还",
+      "createTime": "2026-12-22 09:00:00"
+    },
+    {
       "id": 3001,
       "orderNo": "S3001",
       "userId": 1,
@@ -193,6 +237,19 @@
       "contact": "张三",
       "phone": "13800138000",
       "createTime": "2026-12-24 12:00:00"
+    },
+    {
+      "id": 3002,
+      "orderNo": "S3002",
+      "userId": 1,
+      "type": "seat",
+      "title": "沙发区 · 1人",
+      "detail": "明天 09:00-11:00",
+      "total": 0,
+      "status": "已取消",
+      "contact": "张三",
+      "phone": "13800138000",
+      "createTime": "2026-12-21 18:30:00"
     }
   ],
   "lockers": [
