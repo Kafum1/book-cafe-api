@@ -46,6 +46,15 @@
       "desc": "日常物品的设计逻辑",
       "stock": 2,
       "image": "https://picsum.photos/seed/book301/400/400"
+    },
+    {
+      "id": 401,
+      "name": "猜猜我有多爱你",
+      "category": "儿童绘本",
+      "emoji": "📚",
+      "desc": "温暖亲子绘本",
+      "stock": 5,
+      "image": "https://picsum.photos/seed/book401/400/400"
     }
   ],
   "coffees": [
@@ -75,6 +84,24 @@
       "desc": "茶香浓郁",
       "price": 24,
       "image": "https://picsum.photos/seed/coffee3/400/400"
+    },
+    {
+      "id": 4,
+      "name": "柠檬气泡水",
+      "category": "特调饮品",
+      "emoji": "🍋",
+      "desc": "清爽解腻",
+      "price": 16,
+      "image": "https://picsum.photos/seed/coffee4/400/400"
+    },
+    {
+      "id": 5,
+      "name": "芝士蛋糕",
+      "category": "甜点轻食",
+      "emoji": "🍰",
+      "desc": "下午茶推荐",
+      "price": 28,
+      "image": "https://picsum.photos/seed/coffee5/400/400"
     }
   ],
   "activities": [
@@ -87,6 +114,26 @@
       "desc": "带一本最近在读的书，与书友交换阅读感受。",
       "joined": 12,
       "total": 20
+    },
+    {
+      "id": 2,
+      "emoji": "☕",
+      "title": "咖啡手冲体验课",
+      "time": "周日 14:00-16:00",
+      "location": "一楼吧台区",
+      "desc": "了解手冲器具、水温与萃取，现场品尝不同豆种。",
+      "joined": 8,
+      "total": 12
+    },
+    {
+      "id": 3,
+      "emoji": "🎨",
+      "title": "绘本亲子共读",
+      "time": "下周六 10:00-11:30",
+      "location": "儿童绘本区",
+      "desc": "适合 3-8 岁儿童与家长共同参与。",
+      "joined": 6,
+      "total": 15
     }
   ],
   "orders": [
@@ -111,28 +158,6 @@
       "remark": "",
       "status": "待取餐",
       "createTime": "2026-12-21 16:30:00"
-    },
-    {
-      "id": 1002,
-      "orderNo": "C1002",
-      "userId": 1,
-      "type": "coffee",
-      "title": "咖啡订单",
-      "items": [
-        {
-          "id": 1,
-          "name": "美式咖啡",
-          "emoji": "☕",
-          "spec": "中杯/冰",
-          "count": 1,
-          "price": 18
-        }
-      ],
-      "total": 18,
-      "method": "堂食",
-      "remark": "",
-      "status": "已完成",
-      "createTime": "2026-12-23 10:20:00"
     },
     {
       "id": 2001,
@@ -206,9 +231,9 @@
     {
       "id": "B02",
       "type": "小格口",
-      "status": "使用中",
-      "userId": -1,
-      "nickname": "其他用户",
+      "status": "空闲",
+      "userId": null,
+      "nickname": "",
       "openTime": ""
     },
     {
